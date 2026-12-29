@@ -1,33 +1,83 @@
-# Hi 👋, I'm Aman Singh
+<!--Banner-->
+![Hello World, welcome to my profile](./assets/banner.svg)
 
-![Intro](./assets/hero.svg?v=3)
-![About](./assets/about-life.svg?v=3)
-![Stack](./assets/stack.svg?v=3)
-![ID](./assets/id-dashboard.svg?v=3)
-![Connect](./assets/connect.svg?v=3)
+<!--Mascot-->
+<img align="right" width="38%" src="./assets/mascot.svg" alt="Robot firing a confetti popper">
 
-> B.Tech CSE @ Sitare University (Dean's List, GPA 8.36) -- Aspiring Software Developer. Full-Stack Developer • DSA Problem Solver • Data & ML Explorer.
+<!--Intro-->
+# 😎 ɪ'ᴍ ᴀᴍᴀɴ!
+*Aspiring Software Developer (Full-Stack / DSA / Data & ML)*
 
-## 🚀 Featured Projects
+I am a B.Tech CSE student at Sitare University who enjoys building with Java, Python, React, Spring Boot, Flask and PostgreSQL.
+
+- 🎓 Dean's List at Sitare University, GPA 8.36.
+- 🌱 I'm currently learning machine learning, deep learning and Docker.
+- 🧠 I practise DSA, and built a [LeetCode tracker](https://github.com/amansingh1207/Leetcode_Tracker) for it.
+- ⚖️ I built [CodingJudge](https://codingjudge-frontend.onrender.com/), an online judge for students.
+- 🎯 Goal: crack top tech interviews. Open to internships.
+- 💼 Find me on [LinkedIn](https://www.linkedin.com/in/aman-singh-2a6033233/).
+
+<img src="https://komarev.com/ghpvc/?username=amansingh1207&label=Profile%20views&color=770677&style=for-the-badge" alt="Profile views">
+
+<br clear="both">
+
+---
+
+<!--Tech stack-->
+<h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ 🛠️</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,c,html,css,react,tailwind,bootstrap,nodejs,express,spring,flask,postgres,mysql,mongodb,sklearn,docker,git&perline=10" alt="Java, Python, JavaScript, TypeScript, C, HTML, CSS, React, Tailwind, Bootstrap, Node.js, Express, Spring, Flask, PostgreSQL, MySQL, MongoDB, scikit-learn, Docker, Git">
+</p>
+
+<!--Projects-->
+<h2 align="center">🚀 Fᴇᴀᴛᴜʀᴇᴅ Pʀᴏᴊᴇᴄᴛs 🚀</h2>
 
 | Project | What it is | Links |
 |---|---|---|
-| **CodingJudge — Sitare_Coding_Platform** | Post-contest online judge for students: problem library, Java/C++/Python editor, sandboxed run vs sample tests, submit vs hidden tests, verdicts (AC/WA/CE/RE/TLE/MLE), submission history. React + Spring Boot + PostgreSQL. Updated 2026-10-05. | [Repo](https://github.com/amansingh1207/Sitare_Coding_Platform) · [Live](https://codingjudge-frontend.onrender.com/) |
-| **BLOOP Interpreter** | Beginner-Level Object-Oriented Program: mini scripting language in pure Java. `put … into`, `print`, `if … then`, `repeat N times`. Lexer → AST → evaluator. Sitare University OOP project. | [Repo](https://github.com/amansingh1207/BLOOP_Interpreter) |
-| **YouTube Comments Sentiment Analyser** | Fetches up to 1,200 comments (100/mo × 12 mo) via YouTube Data API v3, VADER sentiment (Pos/Neu/Neg), trend + volume + doughnut charts, top comments, word cloud, CSV export. Flask + Bootstrap + Chart.js. | [Repo](https://github.com/amansingh1207/Youtube-Comment-Analyser-1) · [Live](https://youtube-comment-analyser-1.onrender.com) |
-| **LINKEDIN_PROJECT — Network Analysis** | LinkedIn-style student graph: CSV/Excel → adjacency list, degree distribution, random-walk paths with cycle pruning, reachability stats, histograms. Python. | [Repo](https://github.com/amansingh1207/LINKEDIN_PROJECT) |
-| **Leetcode_Tracker** | LeetCode progress across 35-week program: student/admin/batch dashboards, streak heatmap, badges, leaderboards, weekly champions, CSV import, scheduled GraphQL sync. React+TS + Express + Postgres. | [Repo](https://github.com/amansingh1207/Leetcode_Tracker) · [Live](https://leetcode-tracker-fvm1.onrender.com) |
+| **CodingJudge** | Online judge for students: Java, C++ and Python editor, sandboxed runs, hidden tests and verdicts. React, Spring Boot, PostgreSQL. | [Repo](https://github.com/amansingh1207/Sitare_Coding_Platform) · [Live](https://codingjudge-frontend.onrender.com/) |
+| **LeetCode Tracker** | Progress dashboards for a 35-week program, with streaks, badges and leaderboards. React, TypeScript, Express, PostgreSQL. | [Repo](https://github.com/amansingh1207/Leetcode_Tracker) · [Live](https://leetcode-tracker-fvm1.onrender.com) |
+| **YouTube Comment Analyser** | Sentiment trends, charts and word clouds from up to 1,200 comments. Flask, VADER, Chart.js. | [Repo](https://github.com/amansingh1207/Youtube-Comment-Analyser-1) · [Live](https://youtube-comment-analyser-1.onrender.com) |
+| **BLOOP Interpreter** | A small scripting language in pure Java, from lexer to AST to evaluator. | [Repo](https://github.com/amansingh1207/BLOOP_Interpreter) |
+| **LinkedIn Network Analysis** | Student connection graph with degree distribution, random walks and reachability. Python. | [Repo](https://github.com/amansingh1207/LINKEDIN_PROJECT) |
 
-## 📫 Connect
+<!--GitHub stats-->
+<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <h3>Gɪᴛʜᴜʙ Sᴛᴀᴛs</h3>
+      <img src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=amansingh1207&show_icons=true&hide_rank=true&hide=stars&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="GitHub stats">
+    </td>
+    <td width="50%" align="center">
+      <h3>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</h3>
+      <img src="https://streak-stats.demolab.com/?user=amansingh1207&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak stats">
+    </td>
+  </tr>
+</table>
 
-- LinkedIn: https://www.linkedin.com/in/aman-singh-2a6033233/
-- Email: amansinghjnvmzp@gmail.com
-- GitHub: https://github.com/amansingh1207
-
-## 📊 Verified snapshot (06 Oct 2026, via `gh api`)
-
-- Public repos: **26** · Followers: **1** · Following: **3** · On GitHub since 2024-09-03
-- Prior profile: Full Stack Developer | Data Enthusiast | DSA Solver; stack Python/Java/C/JS, HTML/CSS/Bootstrap/Tailwind, Node/Express/Flask, MongoDB/MySQL, Pandas/NumPy/Matplotlib/scikit-learn.
+<!--Contribution graph-->
+<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amansingh1207&bg_color=220a28&color=ffffff&line=c56a90&point=ffeb95&area=false" alt="Contribution graph">
+</p>
 
 ---
-*Design: deep navy `#070b16`, electric blue `#247bff`, crimson `#ff354f`. All SVGs are self-contained (inline portraits + embedded fonts, no network requests, CSS+SMIL only, reduced-motion respected). Display font: Archivo Black (OFL) + Mono: JetBrains Mono (OFL) — licenses in `assets/fonts/OFL-*.txt`. Portraits: `assets/id.png` (background-removed photo cutout, genuine alpha) + `assets/right_pointing.png` (same cutout, composed left with room on the right). Note: these are photo cutouts, not re-illustrated portraits, and no pointing pose was synthesized — arrows in `connect.svg` provide the direction cue.*
+
+<!--Quote-->
+<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random programming quote">
+</p>
+
+<!--Contact-->
+<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝</h2>
+<p align="center">
+  <a href="mailto:amansinghjnvmzp@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="50" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/aman-singh-2a6033233/"><img src="https://skillicons.dev/icons?i=linkedin" width="50" alt="LinkedIn"></a>
+  <a href="https://github.com/amansingh1207"><img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub"></a>
+</p>
+
+<!--Footer-->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:441350,100:c56a90&height=65&section=footer" alt="">
+</p>
